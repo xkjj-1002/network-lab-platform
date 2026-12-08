@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>网络实验可视化平台 · 众智科学</title>
+<link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-icon" data-icon="orbit"></span>
+    <strong>网络实验可视化平台</strong>
+    <span class="sub">众智科学与网络化产业</span>
+  </div>
+  <div class="top-actions">
+    <span id="status"></span>
+    <button id="import-open" class="primary" data-icon-text="upload">导入网络</button>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="nav">
+    <div class="nav-indicator" aria-hidden="true"></div>
+    <div class="nav-group">实验一 · 实证网络</div>
+    <button data-view="metrics" data-icon="chart-no-axes-column-decreasing">结构指标</button>
+    <button data-view="rich" data-icon="activity">富者越富</button>
+    <button data-view="dismantle" data-icon="git-branch">网络瓦解</button>
+    <button data-view="linkpred" data-icon="share-2">链路预测</button>
+    <button data-view="community" data-icon="boxes">社团划分</button>
+    <div class="nav-group">实验二 · 生成模型</div>
+    <button data-view="exp2" data-icon="network">生成模型实验</button>
+    <div class="nav-foot">
+      计算内核：graph-tool 4.1<br/>
+      参数改动后自动重算<br/>
+      结果只在需要时生成
+    </div>
+  </aside>
+
+  <main>
+    <div class="page-head">
+      <div>
+        <h1 id="title"></h1>
+        <p id="desc"></p>
+      </div>
+    </div>
+
+    <div class="workspace">
+      <section class="panel graph-panel">
+        <div class="panel-head">
+          <span data-icon="share-2"></span>
+          <span>网络拓扑</span>
+          <span id="graph-note" class="note"></span>
+          <label class="graph-toggle" title="节点太密时可以关掉">
+            <input type="checkbox" id="label-toggle" checked/> 放大显示标签
+          </label>
+          <label class="search">
+            <span data-icon="search"></span>
+            <input id="search" placeholder="搜索节点名" autocomplete="off"/>
+          </label>
+        </div>
+        <div id="cy"></div>
+        <div class="graph-help">滚轮缩放 · 点击节点看信息并聚焦邻域 · 双击节点查看 1 跳邻域 · 双击空白返回全图</div>
+        <div id="legend" class="legend"></div>
+      </section>
+
+      <section class="panel result-panel">
+        <div id="tabs" class="page-tabs"></div>
+        <div id="instances" class="instance-bar"></div>
+        <div id="controls" class="controls"></div>
+        <div id="explain" class="explain"></div>
+        <div id="summary" class="summary"></div>
+        <div id="node-info" class="node-info">
+          <div class="ni-empty">点击左侧网络中的节点，查看名称、指标值与排名</div>
+        </div>
+        <div id="charts" class="charts"></div>
+        <div id="tables" class="tables"></div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h2>导入网络</h2>
+      <button id="import-close" class="icon-btn" title="关闭" data-icon="x"></button>
+    </div>
+    <div class="modal-tabs">
+      <button data-tab="library" class="tab active">从库导入</button>
+      <button data-tab="file" class="tab">本地文件</button>
+    </div>
+    <div class="modal-body">
+      <div id="tab-library">
+        <label class="field-label">Netzschleuder 网络名</label>
+        <input id="lib-name" placeholder="例如 karate、dolphins、polblogs"/>
+        <p class="hint">通过 graph-tool 的 Netzschleuder 按名字获取，需要联网；也可以输入本地已有的内置网络名（如 dolphins、power）。</p>
+      </div>
+      <div id="tab-file" class="hidden">
+        <label class="field-label">选择文件</label>
+        <input id="file-input" type="file"
+               accept=".graphml,.xml,.gml,.csv,.txt,.tsv,.edges,.edgelist,.gt,.zst"/>
+        <label class="check"><input type="checkbox" id="file-directed"/> 边表按有向图解析</label>
+        <p class="hint">支持 GraphML / GML / graph-tool（.gt、.gt.zst）/ CSV、TXT 边表（source,target[,weight]），单文件不超过 25 MB。导入后会出现在实验一各模块，参与指标计算、瓦解和扩散模拟。</p>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <span id="import-msg"></span>
+      <button id="import-cancel" class="ghost">取消</button>
+      <button id="import-ok" class="primary">导入</button>
+    </div>
+  </div>
+</div>
+
+<script src="/vendor/icons.js"></script>
+<script src="/vendor/cytoscape.min.js"></script>
+<script src="/vendor/echarts.min.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

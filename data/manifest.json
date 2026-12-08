@@ -1,0 +1,112 @@
+{
+  "wikispeedia_links.gt.zst": {
+    "net": "wikispeedia",
+    "sub": "links",
+    "url": "https://networks.skewed.de/net/wikispeedia/files/links.gt.zst",
+    "bytes": 281606,
+    "sha256": "8c0c248440a163625412d18f07d4eef0e0e8ed13fcc4392233324024ee371e41",
+    "zstd_ok": true
+  },
+  "london_transport.gt.zst": {
+    "net": "london_transport",
+    "sub": null,
+    "url": "https://networks.skewed.de/net/london_transport/files/london_transport.gt.zst",
+    "bytes": 15741,
+    "sha256": "dfa6c75f2d47fec8dcaa53433ac7dd5ec64eb1b59fd4988e4cc6ace635fa0695",
+    "zstd_ok": true
+  },
+  "email_enron.gt.zst": {
+    "net": "email_enron",
+    "sub": null,
+    "url": "https://networks.skewed.de/net/email_enron/files/email_enron.gt.zst",
+    "bytes": 1035970,
+    "sha256": "b576545169768cfbb1d0a8c86fcaae586033a07266598f22eaa7cf6a411d60a6",
+    "zstd_ok": true
+  },
+  "polblogs.gt.zst": {
+    "net": "polblogs",
+    "sub": null,
+    "url": "https://networks.skewed.de/net/polblogs/files/polblogs.gt.zst",
+    "bytes": 67432,
+    "sha256": "667e5b7ff45d59fed438c4190379911613a0a18d7360b1e12b80900a45a8d4af",
+    "zstd_ok": true
+  },
+  "crime.gt.zst": {
+    "net": "crime",
+    "sub": null,
+    "url": "https://networks.skewed.de/net/crime/files/crime.gt.zst",
+    "bytes": 25653,
+    "sha256": "13817ada9bf2f7009d36923f9575bdeaf09a588f3729a338eb9fe49f14dc91e9",
+    "zstd_ok": true
+  },
+  "air500.gt.zst": {
+    "net": "air500",
+    "sub": null,
+    "url": "https://networks.skewed.de/net/air500/files/air500.gt.zst",
+    "bytes": 27367,
+    "sha256": "61d2c763896c50c6079b5dcac5cd41dfad6ce48dcc67cd22649f4aee18124c4f",
+    "zstd_ok": true
+  },
+  "celegans_metabolic.gt.zst": {
+    "net": "celegans_metabolic",
+    "sub": null,
+    "url": "https://networks.skewed.de/net/celegans_metabolic/files/celegans_metabolic.gt.zst",
+    "bytes": 13350,
+    "sha256": "b0d98bddd5efdf2eea4fd8aac44d9771833e5ef4ed5611f0d167355a6f7fbda3",
+    "zstd_ok": true
+  },
+  "netscience.gt.zst": {
+    "net": "netscience",
+    "sub": null,
+    "url": "https://networks.skewed.de/net/netscience/files/netscience.gt.zst",
+    "bytes": 41040,
+    "sha256": "853ea5a28b3b90fa2c3481b6c53d41d36a2d4138cf827bb8c0bc41e7eceadff8",
+    "zstd_ok": true
+  },
+  "email_eu_core_temporal_all.gt.zst": {
+    "net": "email_eu_core_temporal",
+    "sub": "all",
+    "url": "https://networks.skewed.de/net/email_eu_core_temporal/files/all.gt.zst",
+    "bytes": 959103,
+    "sha256": "69679365cac23dff5d474b0fa804128d5bf8d13fe1a7f8a9def5402974efca76",
+    "zstd_ok": true
+  },
+  "dolphins.gt.zst": {
+    "net": "dolphins",
+    "url": "https://networks.skewed.de/net/dolphins/files/dolphins.gt.zst",
+    "bytes": 2212,
+    "sha256": "8e9046225fc58a471c586851492136078042dcf032d7dee5ec6b95bb1b08ee65"
+  },
+  "football.gt.zst": {
+    "net": "football",
+    "url": "https://networks.skewed.de/net/football/files/football.gt.zst",
+    "bytes": 4115,
+    "sha256": "fca70da957f76afe1b8f79bb88f3dc65ccf1f7a826045141ef33530d2a6f632e"
+  },
+  "highschool.gt.zst": {
+    "net": "highschool",
+    "url": "https://networks.skewed.de/net/highschool/files/highschool.gt.zst",
+    "bytes": 3389,
+    "sha256": "bf57b8dba88d9ecc862c53cb83e518a5c377d84b5d7a6d1365a0e6ab0432f787"
+  },
+  "power.gt.zst": {
+    "net": "power",
+    "url": "https://networks.skewed.de/net/power/files/power.gt.zst",
+    "bytes": 88700,
+    "sha256": "bf231a391402a3c7eefaedc41cc471f6b12ffbadb16d2fbafae1672a4c8d684c"
+  },
+  "sp_hospital.gt.zst": {
+    "net": "sp_hospital",
+    "url": "https://networks.skewed.de/net/sp_hospital/files/sp_hospital.gt.zst",
+    "bytes": 49083,
+    "sha256": "ce2c054120b7156fa71d36c384f5bc3f3bea496d5302087276a7c995e9c2099c"
+  },
+  "email_company.gt.zst": {
+    "net": "email_company",
+    "sub": null,
+    "url": "https://networks.skewed.de/net/email_company/files/email_company.gt.zst",
+    "bytes": 247082,
+    "sha256": "68de45e3a78a90c689282d65e5c0577b290d3796d42e068928b548af775a0bc1",
+    "zstd_ok": true
+  }
+}

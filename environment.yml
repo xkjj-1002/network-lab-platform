@@ -1,0 +1,10 @@
+name: gt
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - graph-tool=4.1
+  - matplotlib
+  - pandas
+  - numpy
+  - zstandard
